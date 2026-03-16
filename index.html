@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zapatos Express | Envíos a Nivel Nacional</title>
+    
+    <style>
+        /* Deslizamiento suave al hacer clic en el menú */
+        html { scroll-behavior: smooth; }
+        
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f9; color: #333; }
+
+        /* Banner de Promociones */
+        .banner-promo { background-color: #27ae60; color: white; text-align: center; padding: 10px; font-weight: bold; font-size: 15px; letter-spacing: 1px;}
+
+        /* Encabezado y Menú */
+        header { background-color: #2c3e50; color: white; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: #f39c12; }
+
+        /* Sección Principal */
+        .hero { background-color: #ecf0f1; text-align: center; padding: 50px 20px; margin-bottom: 20px; }
+        
+        /* Botones de compra llamativos */
+        .producto button { background-color: #ff4757; color: white; border: none; padding: 12px 20px; font-size: 16px; font-weight: bold; cursor: pointer; border-radius: 5px; width: 100%; transition: 0.3s; box-shadow: 0 4px 6px rgba(255, 71, 87, 0.3); }
+        .producto button:hover { background-color: #ff6b81; transform: translateY(-2px); }
+
+        /* Tarjetas de Productos */
+        .productos-contenedor { display: flex; justify-content: center; gap: 30px; padding: 20px; flex-wrap: wrap; }
+        .producto { background-color: white; border: 1px solid #eee; border-radius: 8px; padding: 15px; text-align: center; width: 250px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; }
+        .producto:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+        .producto img { width: 100%; height: 220px; object-fit: cover; border-radius: 5px; }
+        .producto h3 { font-size: 18px; color: #2c3e50; margin-bottom: 5px;}
+        .precio { font-size: 22px; font-weight: bold; color: #2c3e50; margin: 10px 0; }
+
+        /* Sentido de Urgencia (Animado) */
+        .urgencia { color: #e74c3c; font-size: 14px; font-weight: bold; margin-bottom: 15px; animation: latido 1.5s infinite; }
+        @keyframes latido { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+
+        /* Prueba Social (Reseñas) */
+        .titulo-seccion { text-align: center; color: #2c3e50; margin-top: 50px; font-size: 28px; padding-top: 20px; }
+        .resenas-contenedor { display: flex; justify-content: center; gap: 20px; padding: 20px; flex-wrap: wrap; background-color: #ffffff; margin-bottom: 40px; }
+        .resena { background-color: #f8f9fa; padding: 20px; border-radius: 8px; width: 260px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.05); }
+        .estrellas { color: #f1c40f; font-size: 20px; margin-bottom: 10px; }
+        .texto-resena { font-style: italic; color: #555; font-size: 15px; }
+        .cliente { font-weight: bold; margin-top: 10px; color: #2c3e50; }
+
+        /* Pie de página */
+        footer { background-color: #2c3e50; color: white; text-align: center; padding: 30px 20px; margin-top: 40px; line-height: 1.6; }
+        
+        /* Botón de WhatsApp */
+        .whatsapp-flotante { position: fixed; bottom: 20px; right: 20px; background-color: #25d366; border-radius: 50%; width: 60px; height: 60px; display: flex; justify-content: center; align-items: center; box-shadow: 0px 4px 10px rgba(0,0,0,0.3); z-index: 1000; transition: transform 0.3s ease; }
+        .whatsapp-flotante img { width: 35px; height: 35px; }
+        .whatsapp-flotante:hover { transform: scale(1.1); }
+
+        /* Diseño Responsivo (Móviles) */
+        @media (max-width: 768px) {
+            header { flex-direction: column; text-align: center; gap: 15px; position: static; }
+            nav ul { flex-direction: column; gap: 10px; }
+            .producto, .resena { width: 100%; max-width: 350px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="banner-promo">
+        🚀 ENVÍO GRATIS a toda Colombia en compras superiores a $150.000 COP
+    </div>
+
+    <header id="inicio">
+        <h1>Zapatos Express</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Pisa fuerte en cada paso</h2>
+            <p>Descubre nuestra colección. Diseños increíbles con envíos seguros desde Floridablanca a todo el país.</p>
+        </section>
+
+        <h2 class="titulo-seccion">Los Favoritos de la Semana</h2>
+        <section class="productos-contenedor">
+            <article class="producto">
+                <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Tenis Deportivos">
+                <h3>Tenis Deportivos Auriverdes</h3>
+                <p class="precio">$135.000 COP</p>
+                <p class="urgencia">🔥 ¡Últimas 2 unidades! Ideales para ir a alentar al equipo.</p>
+                <button>Añadir al carrito</button>
+            </article>
+
+            <article class="producto">
+                <img src="https://images.unsplash.com/photo-1520639888713-7851133b1ed0?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Botas de Cuero">
+                <h3>Botas Clásicas de Cuero</h3>
+                <p class="precio">$180.000 COP</p>
+                <p class="urgencia">⏳ Envío gratis comprando hoy</p>
+                <button>Añadir al carrito</button>
+            </article>
+        </section>
+
+        <h2 id="catalogo" class="titulo-seccion">Nuestro Catálogo Completo</h2>
+        <section class="productos-contenedor">
+            
+            <article class="producto">
+                <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Tenis Urbanos">
+                <h3>Tenis Casuales Vans</h3>
+                <p class="precio">$145.000 COP</p>
+                <button>Añadir al carrito</button>
+            </article>
+
+            <article class="producto">
+                <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Botas Tácticas">
+                <h3>Botas Tácticas de Terreno</h3>
+                <p class="precio">$210.000 COP</p>
+                <button>Añadir al carrito</button>
+            </article>
+
+            <article class="producto">
+                <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Zapatos Elegantes">
+                <h3>Zapatos Oxford Formales</h3>
+                <p class="precio">$195.000 COP</p>
+                <button>Añadir al carrito</button>
+            </article>
+
+            <article class="producto">
+                <img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Tenis Running">
+                <h3>Tenis Running Especiales</h3>
+                <p class="precio">$160.000 COP</p>
+                <button>Añadir al carrito</button>
+            </article>
+
+        </section>
+
+        <h2 class="titulo-seccion">Lo que dicen nuestros clientes</h2>
+        <section class="resenas-contenedor">
+            <div class="resena">
+                <div class="estrellas">★★★★★</div>
+                <p class="texto-resena">"Excelente calidad. Pedí los tenis el martes y el jueves ya los tenía en mi casa. Súper recomendados."</p>
+                <p class="cliente">- Carlos M.</p>
+            </div>
+            <div class="resena">
+                <div class="estrellas">★★★★★</div>
+                <p class="texto-resena">"La atención por WhatsApp fue muy rápida, me ayudaron a elegir mi talla exacta. Las botas son comodísimas."</p>
+                <p class="cliente">- Andrea R.</p>
+            </div>
+            <div class="resena">
+                <div class="estrellas">★★★★☆</div>
+                <p class="texto-resena">"Muy bonitos diseños y llegaron bien empacados. Volveré a comprar pronto."</p>
+                <p class="cliente">- Felipe Gómez</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <p>📍 Ubicados en: <strong>Floridablanca, Santander</strong></p>
+        <p>📦 Envíos garantizados a toda Colombia.</p>
+        <p>✉️ Escríbenos a: <a href="mailto:diazalfaro99@gmail.com" style="color: #f39c12; text-decoration: none; font-weight: bold;">diazalfaro99@gmail.com</a></p>
+        <p>© 2026 Zapatos Express</p>
+    </footer>
+
+    <a href="https://wa.me/573001234567?text=Hola,%20quisiera%20comprar%20unos%20zapatos" class="whatsapp-flotante" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <script>
+        // Buscamos todos los botones de los productos (tanto en Favoritos como en Catálogo)
+        const botonesCarrito = document.querySelectorAll('.producto button');
+
+        // Le damos la orden a cada botón de reaccionar al clic
+        botonesCarrito.forEach(boton => {
+            boton.addEventListener('click', function() {
+                alert('¡Excelente elección! El par de zapatos ha sido añadido a tu carrito.');
+                this.textContent = '¡Añadido! ✅';
+                this.style.backgroundColor = '#27ae60'; // Cambia a color verde
+                this.disabled = true; // Desactiva el botón
+                this.style.cursor = 'not-allowed';
+            });
+        });
+    </script>
+
+</body>
+</html>
